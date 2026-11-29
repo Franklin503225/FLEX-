@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "FLEX",
+    "slug": "flex-social",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "flexapp",
+    "ios": {"supportsTablet": true, "bundleIdentifier": "com.yourcompany.flex"},
+    "android": {"package": "com.yourcompany.flex", "adaptiveIcon": {"backgroundColor": "#101014"}},
+    "plugins": ["expo-web-browser"]
+  }
+}
